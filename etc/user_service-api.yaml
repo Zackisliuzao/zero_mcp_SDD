@@ -1,0 +1,21 @@
+Name: user_service
+Host: 0.0.0.0
+Port: 8888
+
+Log:
+  Mode: console
+  Level: info
+  Encoding: plain
+
+Timeout: 3000
+MaxConns: 10000
+
+MySQL:
+  Host: localhost
+  Port: 3306
+  Username: root
+  Password: ""
+  Database: user_service
+  Charset: utf8mb4
+  ParseTime: true
+  Loc: Local
