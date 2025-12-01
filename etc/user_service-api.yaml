@@ -14,7 +14,7 @@ MySQL:
   Host: localhost
   Port: 3306
   Username: root
-  Password: ""
+  Password: "123456"
   Database: user_service
   Charset: utf8mb4
   ParseTime: true
